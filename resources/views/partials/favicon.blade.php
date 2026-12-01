@@ -1,0 +1,1 @@
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e11d48'/%3E%3Cpath d='M9 9h14v3H9zm0 5h14v2H9zm0 4h14v2H9zm0 4h9v2H9z' fill='white'/%3E%3C/svg%3E">
