@@ -71,7 +71,3 @@ php artisan serve      # terminal 2
 | Tampilan pengunjung | `resources/views/front/`, `layouts/front.blade.php` |
 | Komponen | `resources/views/components/` |
 | Route | `routes/web.php` |
-
-## Lisensi
-
-Proyek pembelajaran.
