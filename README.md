@@ -58,7 +58,7 @@ php artisan serve      # terminal 2
 - Beranda: http://127.0.0.1:8000
 - Login admin: http://127.0.0.1:8000/login (gunakan `ADMIN_EMAIL` dan `ADMIN_PASSWORD` dari `.env`)
 
-> Berita yang dibuat oleh `PostSeeder` adalah data contoh (fiktif) untuk keperluan demonstrasi.
+> Berita yang dibuat oleh `PostSeeder` adalah data contoh untuk demonstrasi.
 
 ## Struktur singkat
 
